@@ -1,7 +1,7 @@
 // Local patches on top of the renamed copy of sandraros/S-RTTI.
 //
 // The build regenerates src/ from upstream every week, so a change made in
-// src/ by hand - or in abap2UI5's src/00/02, which is a copy of this one - is
+// src/ by hand - or in a consumer's copy of it (abap-util, abap2UI5) - is
 // gone with the next run. Whatever this copy needs beyond the rename is listed
 // here and re-applied as the last step of the build. Each patch names the
 // exact upstream text it replaces: when upstream changes that text the run
@@ -20,7 +20,7 @@ const patches = [
     // Written without inline declarations: everything else in this copy is
     // valid on 7.02 (abaplint.json), and the framework's version of the
     // fallback was the only 7.40 syntax in the package.
-    file: "src/z2ui5_cl_srt_structdescr.clas.abap",
+    file: "src/zabaputil_cl_srt_structdescr.clas.abap",
     find: `      component_rtti-type       ?= <component>-type->get_rtti( ).\n`,
     replace:
       `\n` +
