@@ -2,7 +2,7 @@
   "name": "srtti_mirror",
   "private": true,
   "version": "1.0.0",
-  "description": "Mirror of [S-RTTI](https://github.com/sandraros/S-RTTI) renamed to the z2ui5_ namespace",
+  "description": "Mirror of [S-RTTI](https://github.com/sandraros/S-RTTI) renamed to the zabaputil_ namespace of abap-util",
   "scripts": {
     "clone": "git clone --branch 7.40 https://github.com/sandraros/S-RTTI.git input",
     "delete_unit_tests": "find src -name '*testclasses.abap' -exec rm {} + && find src -type f -exec sed -i '/<WITH_UNIT_TESTS>X<\\/WITH_UNIT_TESTS>/d' {} +",
@@ -13,14 +13,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/abap2UI5/mirror-srtti.git"
+    "url": "git+https://github.com/abap-util/mirror-srtti.git"
   },
   "author": "",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/abap2UI5/mirror-srtti/issues"
+    "url": "https://github.com/abap-util/mirror-srtti/issues"
   },
-  "homepage": "https://github.com/abap2UI5/mirror-srtti#readme",
+  "homepage": "https://github.com/abap-util/mirror-srtti#readme",
   "dependencies": {
     "@abaplint/cli": "2.120.75"
   }

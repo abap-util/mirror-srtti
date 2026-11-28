@@ -1,7 +1,7 @@
 "! <p class="shorttext synchronized" lang="en">Serializable RTTI object type</p>
-class z2ui5_cl_srt_objectdescr definition
+class zabaputil_cl_srt_objectdescr definition
   public
-  inheriting from z2ui5_cl_srt_typedescr
+  inheriting from zabaputil_cl_srt_typedescr
   create public .
 
 public section.
@@ -21,7 +21,7 @@ ENDCLASS.
 
 
 
-CLASS z2ui5_cl_srt_objectdescr IMPLEMENTATION.
+CLASS zabaputil_cl_srt_objectdescr IMPLEMENTATION.
 
 
   METHOD constructor.
