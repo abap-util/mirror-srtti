@@ -1,7 +1,7 @@
 "! <p class="shorttext synchronized" lang="en">Serializable RTTI complex type</p>
-CLASS zabaputil_cl_srt_complexdescr DEFINITION
+CLASS zabaputil_cl_util_srt_complex DEFINITION
   PUBLIC
-  INHERITING FROM zabaputil_cl_srt_datadescr
+  INHERITING FROM zabaputil_cl_util_srt_data
   CREATE PUBLIC .
 
   PUBLIC SECTION.
@@ -11,5 +11,5 @@ ENDCLASS.
 
 
 
-CLASS zabaputil_cl_srt_complexdescr IMPLEMENTATION.
+CLASS zabaputil_cl_util_srt_complex IMPLEMENTATION.
 ENDCLASS.

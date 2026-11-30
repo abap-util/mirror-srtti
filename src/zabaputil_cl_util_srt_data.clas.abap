@@ -1,7 +1,7 @@
 "! <p class="shorttext synchronized" lang="en">Serializable RTTI data object</p>
-CLASS zabaputil_cl_srt_datadescr DEFINITION
+CLASS zabaputil_cl_util_srt_data DEFINITION
   PUBLIC
-  INHERITING FROM zabaputil_cl_srt_typedescr
+  INHERITING FROM zabaputil_cl_util_srt_type
   CREATE PUBLIC .
 
   PUBLIC SECTION.
@@ -11,5 +11,5 @@ ENDCLASS.
 
 
 
-CLASS zabaputil_cl_srt_datadescr IMPLEMENTATION.
+CLASS zabaputil_cl_util_srt_data IMPLEMENTATION.
 ENDCLASS.

@@ -1,7 +1,7 @@
 "! <p class="shorttext synchronized" lang="en">Serializable RTTI interface</p>
-CLASS zabaputil_cl_srt_intfdescr DEFINITION
+CLASS zabaputil_cl_util_srt_intf DEFINITION
   PUBLIC
-  INHERITING FROM zabaputil_cl_srt_objectdescr
+  INHERITING FROM zabaputil_cl_util_srt_object
   CREATE PUBLIC.
 
   PUBLIC SECTION.
@@ -16,7 +16,7 @@ CLASS zabaputil_cl_srt_intfdescr DEFINITION
 ENDCLASS.
 
 
-CLASS zabaputil_cl_srt_intfdescr IMPLEMENTATION.
+CLASS zabaputil_cl_util_srt_intf IMPLEMENTATION.
   METHOD constructor.
     super->constructor( rtti ).
     intf_kind = rtti->intf_kind.

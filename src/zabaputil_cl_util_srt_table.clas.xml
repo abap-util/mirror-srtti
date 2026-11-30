@@ -3,9 +3,9 @@
  <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
   <asx:values>
    <VSEOCLASS>
-    <CLSNAME>ZABAPUTIL_CL_SRT_REFDESCR</CLSNAME>
+    <CLSNAME>ZABAPUTIL_CL_UTIL_SRT_TABLE</CLSNAME>
     <LANGU>E</LANGU>
-    <DESCRIPT>Serializable RTTI reference</DESCRIPT>
+    <DESCRIPT>Serializable RTTI table</DESCRIPT>
     <STATE>1</STATE>
     <CLSCCINCL>X</CLSCCINCL>
     <FIXPT>X</FIXPT>

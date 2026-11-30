@@ -1,7 +1,7 @@
 "! <p class="shorttext synchronized" lang="en">Serializable RTTI class</p>
-CLASS zabaputil_cl_srt_classdescr DEFINITION
+CLASS zabaputil_cl_util_srt_class DEFINITION
   PUBLIC
-  INHERITING FROM zabaputil_cl_srt_objectdescr
+  INHERITING FROM zabaputil_cl_util_srt_object
   CREATE PUBLIC.
 
   PUBLIC SECTION.
@@ -17,7 +17,7 @@ CLASS zabaputil_cl_srt_classdescr DEFINITION
 ENDCLASS.
 
 
-CLASS zabaputil_cl_srt_classdescr IMPLEMENTATION.
+CLASS zabaputil_cl_util_srt_class IMPLEMENTATION.
   METHOD constructor.
     super->constructor( rtti ).
     class_kind        = rtti->class_kind.

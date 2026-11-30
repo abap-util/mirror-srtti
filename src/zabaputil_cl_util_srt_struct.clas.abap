@@ -1,7 +1,7 @@
 "! <p class="shorttext synchronized" lang="en">Serializable RTTI structure</p>
-CLASS zabaputil_cl_srt_structdescr DEFINITION
+CLASS zabaputil_cl_util_srt_struct DEFINITION
   PUBLIC
-  INHERITING FROM zabaputil_cl_srt_complexdescr
+  INHERITING FROM zabaputil_cl_util_srt_complex
   CREATE PUBLIC.
 
   PUBLIC SECTION.
@@ -9,7 +9,7 @@ CLASS zabaputil_cl_srt_structdescr DEFINITION
     TYPES:
       BEGIN OF sabap_componentdescr,
         name       TYPE string,
-        type       TYPE REF TO zabaputil_cl_srt_datadescr,
+        type       TYPE REF TO zabaputil_cl_util_srt_data,
         as_include TYPE abap_bool,
         suffix     TYPE string,
       END OF sabap_componentdescr.
@@ -30,11 +30,11 @@ CLASS zabaputil_cl_srt_structdescr DEFINITION
 ENDCLASS.
 
 
-CLASS zabaputil_cl_srt_structdescr IMPLEMENTATION.
+CLASS zabaputil_cl_util_srt_struct IMPLEMENTATION.
   METHOD constructor.
     DATA components_rtti TYPE abap_component_tab.
     DATA scomponent      TYPE sabap_componentdescr.
-    DATA scomponent_rtti TYPE REF TO zabaputil_cl_srt_datadescr.
+    DATA scomponent_rtti TYPE REF TO zabaputil_cl_util_srt_data.
 
     FIELD-SYMBOLS <component> TYPE abap_componentdescr.
 
@@ -50,7 +50,7 @@ CLASS zabaputil_cl_srt_structdescr IMPLEMENTATION.
       CLEAR scomponent.
       scomponent-name = <component>-name.
 
-      scomponent_rtti ?= zabaputil_cl_srt_datadescr=>create_by_rtti( <component>-type ).
+      scomponent_rtti ?= zabaputil_cl_util_srt_data=>create_by_rtti( <component>-type ).
       scomponent-type       = scomponent_rtti.
       scomponent-as_include = <component>-as_include.
       scomponent-suffix     = <component>-suffix.

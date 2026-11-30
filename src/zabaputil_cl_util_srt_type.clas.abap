@@ -1,5 +1,5 @@
 "! <p class="shorttext synchronized" lang="en">Serializable RTTI any type</p>
-CLASS zabaputil_cl_srt_typedescr DEFINITION
+CLASS zabaputil_cl_util_srt_type DEFINITION
   PUBLIC
   CREATE PUBLIC.
 
@@ -28,19 +28,19 @@ CLASS zabaputil_cl_srt_typedescr DEFINITION
       IMPORTING
         !rtti TYPE REF TO cl_abap_typedescr
       RETURNING
-        VALUE(srtti) TYPE REF TO zabaputil_cl_srt_typedescr.
+        VALUE(srtti) TYPE REF TO zabaputil_cl_util_srt_type.
     CLASS-METHODS create_by_data_object
       IMPORTING
         !data_object TYPE any
       RETURNING
-        VALUE(srtti) TYPE REF TO zabaputil_cl_srt_typedescr.
+        VALUE(srtti) TYPE REF TO zabaputil_cl_util_srt_type.
   PROTECTED SECTION.
   PRIVATE SECTION.
 
 ENDCLASS.
 
 
-CLASS zabaputil_cl_srt_typedescr IMPLEMENTATION.
+CLASS zabaputil_cl_util_srt_type IMPLEMENTATION.
   METHOD constructor.
     absolute_name = rtti->absolute_name.
     type_kind     = rtti->type_kind.
@@ -69,42 +69,42 @@ CLASS zabaputil_cl_srt_typedescr IMPLEMENTATION.
       WHEN cl_abap_typedescr=>kind_elem.
 
         elem_rtti ?= rtti.
-        CREATE OBJECT srtti TYPE zabaputil_cl_srt_elemdescr
+        CREATE OBJECT srtti TYPE zabaputil_cl_util_srt_elem
           EXPORTING rtti = elem_rtti.
 
       WHEN cl_abap_typedescr=>kind_struct.
 
         struct_rtti ?= rtti.
-        CREATE OBJECT srtti TYPE zabaputil_cl_srt_structdescr
+        CREATE OBJECT srtti TYPE zabaputil_cl_util_srt_struct
           EXPORTING rtti = struct_rtti.
 
       WHEN cl_abap_typedescr=>kind_table.
 
         table_rtti ?= rtti.
-        CREATE OBJECT srtti TYPE zabaputil_cl_srt_tabledescr
+        CREATE OBJECT srtti TYPE zabaputil_cl_util_srt_table
           EXPORTING rtti = table_rtti.
 
       WHEN cl_abap_typedescr=>kind_ref.
 
         ref_rtti ?= rtti.
-        CREATE OBJECT srtti TYPE zabaputil_cl_srt_refdescr
+        CREATE OBJECT srtti TYPE zabaputil_cl_util_srt_ref
           EXPORTING rtti = ref_rtti.
 
       WHEN cl_abap_typedescr=>kind_class.
 
         class_rtti ?= rtti.
-        CREATE OBJECT srtti TYPE zabaputil_cl_srt_classdescr
+        CREATE OBJECT srtti TYPE zabaputil_cl_util_srt_class
           EXPORTING rtti = class_rtti.
 
       WHEN cl_abap_typedescr=>kind_intf.
 
         intf_rtti ?= rtti.
-        CREATE OBJECT srtti TYPE zabaputil_cl_srt_intfdescr
+        CREATE OBJECT srtti TYPE zabaputil_cl_util_srt_intf
           EXPORTING rtti = intf_rtti.
 
       WHEN OTHERS.
         " Unsupported (new ABAP features in the future)
-        RAISE EXCEPTION TYPE zabaputil_cx_srt.
+        RAISE EXCEPTION TYPE zabaputil_cx_util_srt.
     ENDCASE.
   ENDMETHOD.
 

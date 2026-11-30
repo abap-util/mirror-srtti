@@ -1,12 +1,12 @@
 "! <p class="shorttext synchronized" lang="en">Serializable RTTI reference</p>
-CLASS zabaputil_cl_srt_refdescr DEFINITION
+CLASS zabaputil_cl_util_srt_ref DEFINITION
   PUBLIC
-  INHERITING FROM zabaputil_cl_srt_datadescr
+  INHERITING FROM zabaputil_cl_util_srt_data
   CREATE PUBLIC.
 
   PUBLIC SECTION.
 
-    DATA referenced_type TYPE REF TO zabaputil_cl_srt_typedescr.
+    DATA referenced_type TYPE REF TO zabaputil_cl_util_srt_type.
 
     METHODS constructor
       IMPORTING
@@ -19,10 +19,10 @@ CLASS zabaputil_cl_srt_refdescr DEFINITION
 ENDCLASS.
 
 
-CLASS zabaputil_cl_srt_refdescr IMPLEMENTATION.
+CLASS zabaputil_cl_util_srt_ref IMPLEMENTATION.
   METHOD constructor.
     super->constructor( rtti ).
-    CREATE OBJECT referenced_type TYPE zabaputil_cl_srt_typedescr
+    CREATE OBJECT referenced_type TYPE zabaputil_cl_util_srt_type
       EXPORTING rtti = rtti->get_referenced_type( ).
     IF referenced_type->not_serializable = abap_true.
       not_serializable = abap_true.

@@ -1,7 +1,7 @@
 "! <p class="shorttext synchronized" lang="en">Serializable RTTI elementary type</p>
-CLASS zabaputil_cl_srt_elemdescr DEFINITION
+CLASS zabaputil_cl_util_srt_elem DEFINITION
   PUBLIC
-  INHERITING FROM zabaputil_cl_srt_datadescr
+  INHERITING FROM zabaputil_cl_util_srt_data
   CREATE PUBLIC.
 
   PUBLIC SECTION.
@@ -27,7 +27,7 @@ ENDCLASS.
 
 
 
-CLASS zabaputil_cl_srt_elemdescr IMPLEMENTATION.
+CLASS zabaputil_cl_util_srt_elem IMPLEMENTATION.
 
 
   METHOD constructor.
@@ -89,7 +89,7 @@ CLASS zabaputil_cl_srt_elemdescr IMPLEMENTATION.
       WHEN cl_abap_typedescr=>typekind_decfloat34.
         rtti = cl_abap_elemdescr=>get_decfloat34( ).
       WHEN OTHERS.
-        RAISE EXCEPTION TYPE zabaputil_cx_srt.
+        RAISE EXCEPTION TYPE zabaputil_cx_util_srt.
     ENDCASE.
   ENDMETHOD.
 ENDCLASS.

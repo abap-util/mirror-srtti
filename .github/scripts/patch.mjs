@@ -20,7 +20,7 @@ const patches = [
     // Written without inline declarations: everything else in this copy is
     // valid on 7.02 (abaplint.json), and the framework's version of the
     // fallback was the only 7.40 syntax in the package.
-    file: "src/zabaputil_cl_srt_structdescr.clas.abap",
+    file: "src/zabaputil_cl_util_srt_struct.clas.abap",
     find: `      component_rtti-type       ?= <component>-type->get_rtti( ).\n`,
     replace:
       `\n` +
