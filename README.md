@@ -11,3 +11,10 @@ take `src/` from here:
 * abap2UI5 vendors it into `src/00/02` and renames the objects to its own
   namespace (`zabaputil_cl_srt_typedescr` becomes `z2ui5_cl_ui5_srt_type`) -
   see its `.github/workflows/vendor-mirror.yaml`
+
+## License
+
+S-RTTI is the work of sandraros, published under the MIT License -
+[LICENSE](LICENSE) carries upstream's copyright notice next to that of this
+mirror, whose renaming and patches are under the same licence. A project that
+takes `src/` from here carries that notice along.
